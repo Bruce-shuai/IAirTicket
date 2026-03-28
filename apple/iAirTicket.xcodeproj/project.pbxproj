@@ -1,0 +1,748 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0AC8F7964132AA847BFAFA72 /* HomeDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ABE564D38856426EB351B44 /* HomeDashboardView.swift */; };
+		0F95AD2C0CC3EDF94D4288B0 /* PreviewFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = A139C785A3C313369118B32D /* PreviewFixtures.swift */; };
+		19EFC56F6D1045BF770A709B /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6501B0F22C73919F300CDF /* RootTabView.swift */; };
+		1BADC5EBBF9BB6AAE7FC38E2 /* SearchResultsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BC8E2496093E3E6C614FE04 /* SearchResultsSection.swift */; };
+		359A18E06A34BC8F4E8AE82C /* MenuBarPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A0E40CD9F6444CACD38AA0 /* MenuBarPanelView.swift */; };
+		38DF6FB5556D5F8817631F32 /* WatchSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F3DB9D711C8621CC820F225 /* WatchSummaryView.swift */; };
+		6CA117305D7F4EFEE061CC5C /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8330A8FBF7360C396B4BD23B /* AppTheme.swift */; };
+		6E13BC1282E344F5D0ACE5FE /* PreviewFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = A139C785A3C313369118B32D /* PreviewFixtures.swift */; };
+		6ED2EB95B24CDA77D5F01819 /* AirTicketModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BA9CE4BF0F3D24BE7C16809 /* AirTicketModels.swift */; };
+		7E048DF4BF847DABFFC11317 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F76CDECCF282B83569AD43C /* APIClient.swift */; };
+		7F37F9E76C96401ED7042315 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 84BA6BE07578E271E49C9104 /* Cocoa.framework */; };
+		936F2329C67D57F04AF3DD1E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43796525F59AE8B66DE28EF0 /* Assets.xcassets */; };
+		992C48E02DDDB96AB9DB9AAF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 663A39540DDA0EDD5BF341AD /* Foundation.framework */; };
+		9E729ED76630752EF5FC773C /* PriceTrendCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0461E8A4DB7B4947411E41B /* PriceTrendCard.swift */; };
+		9EC825E3DB01C8FDE702A38E /* SubscriptionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2AE04A4FA01E57249C55086 /* SubscriptionListView.swift */; };
+		A0626F9BB76AE77827596DD2 /* HomeDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9300C2534B176C8468174FFD /* HomeDashboardViewModel.swift */; };
+		A1E0D1ED7B5D04568105B8AD /* AirTicketModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BA9CE4BF0F3D24BE7C16809 /* AirTicketModels.swift */; };
+		AB2A9BCB61CC31BF93C83001 /* iAirTicketMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88DC6AA7C659E1077FA5EE67 /* iAirTicketMacApp.swift */; };
+		BCCB7C59F6F3E65E432C0AEE /* iAirTicketWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A947A357D1A7149F2B95DB69 /* iAirTicketWatchApp.swift */; };
+		BD9B6C383917980B6EE23544 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43796525F59AE8B66DE28EF0 /* Assets.xcassets */; };
+		E26C5A79A566F023B3EBC644 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43796525F59AE8B66DE28EF0 /* Assets.xcassets */; };
+		E2CA5E08ED57D6870C4BFE49 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BCBC293F94CAB09AB57E77B3 /* Foundation.framework */; };
+		E59E7B42853660DB5D8CB763 /* AirTicketModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BA9CE4BF0F3D24BE7C16809 /* AirTicketModels.swift */; };
+		EEB6B85283E073BD91C0A1C1 /* PreviewFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = A139C785A3C313369118B32D /* PreviewFixtures.swift */; };
+		F05A2E7D8355C832E2107035 /* SyncStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55519CCF091831F3A51980A6 /* SyncStatusCard.swift */; };
+		F0DE3B9A19AA2FF4AC1985DC /* iAirTicketiPhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D85C680F2516D10A6B5FB8 /* iAirTicketiPhoneApp.swift */; };
+		FEBA30EC9515931C196E3773 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8330A8FBF7360C396B4BD23B /* AppTheme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00D85C680F2516D10A6B5FB8 /* iAirTicketiPhoneApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = iAirTicketiPhoneApp.swift; sourceTree = "<group>"; };
+		0F3DB9D711C8621CC820F225 /* WatchSummaryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WatchSummaryView.swift; sourceTree = "<group>"; };
+		116AA6F842334DA6CFCE6728 /* iAirTicketWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iAirTicketWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		29EAF37A9FDA56D82574186A /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2BA9CE4BF0F3D24BE7C16809 /* AirTicketModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AirTicketModels.swift; sourceTree = "<group>"; };
+		43796525F59AE8B66DE28EF0 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		55519CCF091831F3A51980A6 /* SyncStatusCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SyncStatusCard.swift; sourceTree = "<group>"; };
+		5A51F6F73E51740F50E82CE8 /* iAirTicketMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iAirTicketMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5ABE564D38856426EB351B44 /* HomeDashboardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeDashboardView.swift; sourceTree = "<group>"; };
+		5F76CDECCF282B83569AD43C /* APIClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		663A39540DDA0EDD5BF341AD /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		8330A8FBF7360C396B4BD23B /* AppTheme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		84BA6BE07578E271E49C9104 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		88DC6AA7C659E1077FA5EE67 /* iAirTicketMacApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = iAirTicketMacApp.swift; sourceTree = "<group>"; };
+		8E6501B0F22C73919F300CDF /* RootTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		9300C2534B176C8468174FFD /* HomeDashboardViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeDashboardViewModel.swift; sourceTree = "<group>"; };
+		9BC8E2496093E3E6C614FE04 /* SearchResultsSection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SearchResultsSection.swift; sourceTree = "<group>"; };
+		A139C785A3C313369118B32D /* PreviewFixtures.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreviewFixtures.swift; sourceTree = "<group>"; };
+		A2AE04A4FA01E57249C55086 /* SubscriptionListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SubscriptionListView.swift; sourceTree = "<group>"; };
+		A947A357D1A7149F2B95DB69 /* iAirTicketWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = iAirTicketWatchApp.swift; sourceTree = "<group>"; };
+		B7A0E40CD9F6444CACD38AA0 /* MenuBarPanelView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MenuBarPanelView.swift; sourceTree = "<group>"; };
+		BCBC293F94CAB09AB57E77B3 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS11.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		CB52A25628B655FE048954A1 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D62C7A69109C0A02AE728C23 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E0461E8A4DB7B4947411E41B /* PriceTrendCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PriceTrendCard.swift; sourceTree = "<group>"; };
+		EE32854C81BD8F2A4C8FAD22 /* iAirTicketiPhone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iAirTicketiPhone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		454F69E6898BDC898085BF68 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2CA5E08ED57D6870C4BFE49 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CB030CEF797E5BBAC9DAE840 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				992C48E02DDDB96AB9DB9AAF /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D512A2BA7F808E440596FA2E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F37F9E76C96401ED7042315 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1F9C8F0481BAC4B68DBEA081 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				43796525F59AE8B66DE28EF0 /* Assets.xcassets */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		21A97BED3C5F1F9DB9EFD0D7 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				9300C2534B176C8468174FFD /* HomeDashboardViewModel.swift */,
+			);
+			name = ViewModels;
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		25979F99F07B36352AB4E835 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A651E01B3249B0A7321AEBDD /* iOS */,
+				DCD2DC840B925E34A415AB89 /* OS X */,
+				D9D1A2C0D48168E574B804F6 /* watchOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		46FE032204D663A3E733F59B /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				88DC6AA7C659E1077FA5EE67 /* iAirTicketMacApp.swift */,
+				D62C7A69109C0A02AE728C23 /* Info.plist */,
+				B7A0E40CD9F6444CACD38AA0 /* MenuBarPanelView.swift */,
+			);
+			name = Mac;
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		596AC92DBDD52FB6AF5EA793 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				A139C785A3C313369118B32D /* PreviewFixtures.swift */,
+			);
+			name = Support;
+			path = Support;
+			sourceTree = "<group>";
+		};
+		67ECE6ADBEDA57A3105A5D3A /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				A947A357D1A7149F2B95DB69 /* iAirTicketWatchApp.swift */,
+				CB52A25628B655FE048954A1 /* Info.plist */,
+				0F3DB9D711C8621CC820F225 /* WatchSummaryView.swift */,
+			);
+			name = Watch;
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		7403E8F05F8D07334189F88C /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				5F76CDECCF282B83569AD43C /* APIClient.swift */,
+			);
+			name = Networking;
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		767E279ADA8BDB17EA5453BE /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B1CCCE3B68AD546CBC204632 /* DesignSystem */,
+				FD747916D7E4FBB7C4004820 /* Models */,
+				7403E8F05F8D07334189F88C /* Networking */,
+				1F9C8F0481BAC4B68DBEA081 /* Resources */,
+				596AC92DBDD52FB6AF5EA793 /* Support */,
+				21A97BED3C5F1F9DB9EFD0D7 /* ViewModels */,
+				CDC2AA7F591FC0999AECBD95 /* Views */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A651E01B3249B0A7321AEBDD /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				663A39540DDA0EDD5BF341AD /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		A7D15147F53E9CFC7471CC80 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EE32854C81BD8F2A4C8FAD22 /* iAirTicketiPhone.app */,
+				5A51F6F73E51740F50E82CE8 /* iAirTicketMac.app */,
+				116AA6F842334DA6CFCE6728 /* iAirTicketWatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B1CCCE3B68AD546CBC204632 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				8330A8FBF7360C396B4BD23B /* AppTheme.swift */,
+			);
+			name = DesignSystem;
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		CDC2AA7F591FC0999AECBD95 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5ABE564D38856426EB351B44 /* HomeDashboardView.swift */,
+				E0461E8A4DB7B4947411E41B /* PriceTrendCard.swift */,
+				9BC8E2496093E3E6C614FE04 /* SearchResultsSection.swift */,
+				A2AE04A4FA01E57249C55086 /* SubscriptionListView.swift */,
+				55519CCF091831F3A51980A6 /* SyncStatusCard.swift */,
+			);
+			name = Views;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D57C7D2DD3777B9D950D99E2 /* iPhone */ = {
+			isa = PBXGroup;
+			children = (
+				00D85C680F2516D10A6B5FB8 /* iAirTicketiPhoneApp.swift */,
+				29EAF37A9FDA56D82574186A /* Info.plist */,
+				8E6501B0F22C73919F300CDF /* RootTabView.swift */,
+			);
+			name = iPhone;
+			path = iPhone;
+			sourceTree = "<group>";
+		};
+		D9D1A2C0D48168E574B804F6 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				BCBC293F94CAB09AB57E77B3 /* Foundation.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		DCD2DC840B925E34A415AB89 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				84BA6BE07578E271E49C9104 /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		E44318BA2CD5CBF6D5BFE580 = {
+			isa = PBXGroup;
+			children = (
+				25979F99F07B36352AB4E835 /* Frameworks */,
+				D57C7D2DD3777B9D950D99E2 /* iPhone */,
+				46FE032204D663A3E733F59B /* Mac */,
+				A7D15147F53E9CFC7471CC80 /* Products */,
+				767E279ADA8BDB17EA5453BE /* Shared */,
+				67ECE6ADBEDA57A3105A5D3A /* Watch */,
+			);
+			sourceTree = "<group>";
+		};
+		FD747916D7E4FBB7C4004820 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2BA9CE4BF0F3D24BE7C16809 /* AirTicketModels.swift */,
+			);
+			name = Models;
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3DE85734A88C4832FD4D840C /* iAirTicketiPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FD60C5D9DFDC7A916071198 /* Build configuration list for PBXNativeTarget "iAirTicketiPhone" */;
+			buildPhases = (
+				F7AD820F82196B65D74D8092 /* Sources */,
+				CB030CEF797E5BBAC9DAE840 /* Frameworks */,
+				6CEFC9FB91B7D5B9166C43C8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iAirTicketiPhone;
+			productName = iAirTicketiPhone;
+			productReference = EE32854C81BD8F2A4C8FAD22 /* iAirTicketiPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		42431FD1F901C491E8DC3E33 /* iAirTicketWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A84C5ED7EF997FF9B8E0FC8 /* Build configuration list for PBXNativeTarget "iAirTicketWatch" */;
+			buildPhases = (
+				784B512511F953D454F44B0F /* Sources */,
+				454F69E6898BDC898085BF68 /* Frameworks */,
+				91126671ADE036C0FD7F5351 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iAirTicketWatch;
+			productName = iAirTicketWatch;
+			productReference = 116AA6F842334DA6CFCE6728 /* iAirTicketWatch.app */;
+			productType = "com.apple.product-type.application.watchapp2";
+		};
+		9CB14D15177CE7D46D066231 /* iAirTicketMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0EB2B3A7EE1E1CD540E8126B /* Build configuration list for PBXNativeTarget "iAirTicketMac" */;
+			buildPhases = (
+				CD04048D4986119E7BC05928 /* Sources */,
+				D512A2BA7F808E440596FA2E /* Frameworks */,
+				E42A5A3BA6AA7D1287DC048D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iAirTicketMac;
+			productName = iAirTicketMac;
+			productReference = 5A51F6F73E51740F50E82CE8 /* iAirTicketMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0A0259CB9F9A4E2BA564A14B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = E8AF5E548F6B3960D3C7B044 /* Build configuration list for PBXProject "iAirTicket" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E44318BA2CD5CBF6D5BFE580;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A7D15147F53E9CFC7471CC80 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3DE85734A88C4832FD4D840C /* iAirTicketiPhone */,
+				9CB14D15177CE7D46D066231 /* iAirTicketMac */,
+				42431FD1F901C491E8DC3E33 /* iAirTicketWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6CEFC9FB91B7D5B9166C43C8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E26C5A79A566F023B3EBC644 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91126671ADE036C0FD7F5351 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				936F2329C67D57F04AF3DD1E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E42A5A3BA6AA7D1287DC048D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD9B6C383917980B6EE23544 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		784B512511F953D454F44B0F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1E0D1ED7B5D04568105B8AD /* AirTicketModels.swift in Sources */,
+				BCCB7C59F6F3E65E432C0AEE /* iAirTicketWatchApp.swift in Sources */,
+				6E13BC1282E344F5D0ACE5FE /* PreviewFixtures.swift in Sources */,
+				38DF6FB5556D5F8817631F32 /* WatchSummaryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD04048D4986119E7BC05928 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E59E7B42853660DB5D8CB763 /* AirTicketModels.swift in Sources */,
+				FEBA30EC9515931C196E3773 /* AppTheme.swift in Sources */,
+				AB2A9BCB61CC31BF93C83001 /* iAirTicketMacApp.swift in Sources */,
+				359A18E06A34BC8F4E8AE82C /* MenuBarPanelView.swift in Sources */,
+				0F95AD2C0CC3EDF94D4288B0 /* PreviewFixtures.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7AD820F82196B65D74D8092 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6ED2EB95B24CDA77D5F01819 /* AirTicketModels.swift in Sources */,
+				7E048DF4BF847DABFFC11317 /* APIClient.swift in Sources */,
+				6CA117305D7F4EFEE061CC5C /* AppTheme.swift in Sources */,
+				0AC8F7964132AA847BFAFA72 /* HomeDashboardView.swift in Sources */,
+				A0626F9BB76AE77827596DD2 /* HomeDashboardViewModel.swift in Sources */,
+				F0DE3B9A19AA2FF4AC1985DC /* iAirTicketiPhoneApp.swift in Sources */,
+				EEB6B85283E073BD91C0A1C1 /* PreviewFixtures.swift in Sources */,
+				9E729ED76630752EF5FC773C /* PriceTrendCard.swift in Sources */,
+				19EFC56F6D1045BF770A709B /* RootTabView.swift in Sources */,
+				1BADC5EBBF9BB6AAE7FC38E2 /* SearchResultsSection.swift in Sources */,
+				9EC825E3DB01C8FDE702A38E /* SubscriptionListView.swift in Sources */,
+				F05A2E7D8355C832E2107035 /* SyncStatusCard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		10D3E2C560B2382F7E13755C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = Shared/Resources;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Mac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iairticket.mac;
+				PRODUCT_MODULE_NAME = iAirTicketMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1E21EE56148AD010D0213F78 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = Shared/Resources;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iPhone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iairticket.iphone;
+				PRODUCT_MODULE_NAME = iAirTicketiPhone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5176955E1EB2384052F35263 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8E43702B9CCB7C742B1DAFD7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = Shared/Resources;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Mac/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iairticket.mac;
+				PRODUCT_MODULE_NAME = iAirTicketMac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		95B14F946B676878FEDC00F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = Shared/Resources;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iairticket.watch;
+				PRODUCT_MODULE_NAME = iAirTicketWatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		9C81357EB56AAAE853C1C366 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = Shared/Resources;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = iPhone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iairticket.iphone;
+				PRODUCT_MODULE_NAME = iAirTicketiPhone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A3FF29758D1AFAF1E457EF1D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E30DC183856B06E13FE36868 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = Shared/Resources;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Watch/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iairticket.watch;
+				PRODUCT_MODULE_NAME = iAirTicketWatch;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A84C5ED7EF997FF9B8E0FC8 /* Build configuration list for PBXNativeTarget "iAirTicketWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				95B14F946B676878FEDC00F1 /* Debug */,
+				E30DC183856B06E13FE36868 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0EB2B3A7EE1E1CD540E8126B /* Build configuration list for PBXNativeTarget "iAirTicketMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10D3E2C560B2382F7E13755C /* Debug */,
+				8E43702B9CCB7C742B1DAFD7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6FD60C5D9DFDC7A916071198 /* Build configuration list for PBXNativeTarget "iAirTicketiPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1E21EE56148AD010D0213F78 /* Debug */,
+				9C81357EB56AAAE853C1C366 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E8AF5E548F6B3960D3C7B044 /* Build configuration list for PBXProject "iAirTicket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5176955E1EB2384052F35263 /* Debug */,
+				A3FF29758D1AFAF1E457EF1D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0A0259CB9F9A4E2BA564A14B /* Project object */;
+}
